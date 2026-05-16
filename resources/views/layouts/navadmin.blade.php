@@ -1,0 +1,50 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            POLGAN
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/dashboard">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/users">
+                        Users
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/products">
+                        Products
+                    </a>
+                </li>
+
+            </ul>
+            <form action="{{ route('logout') }}" method="POST" class="d-flex ms-auto">
+    @csrf
+
+    <button type="submit" class="btn btn-danger btn-sm">
+        Logout
+    </button>
+</form>
+
+        </div>
+
+    </div>
+
+</nav>
